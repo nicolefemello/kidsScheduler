@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1001,
+    "name": "Pessoa Exemplo 01",
+    "status": "active",
+    "type": "volunteer",
+    "category": "adult",
+    "gender": "female",
+    "performance": "high",
+    "funcoes": {
+      "red": true,
+      "yellow": "responsavel",
+      "green": true,
+      "plaquinha": true,
+      "recepcao": true
+    }
+  },
+  {
+    "id": 1002,
+    "name": "Pessoa Exemplo 02",
+    "status": "active",
+    "type": "volunteer",
+    "category": "strong",
+    "gender": "male",
+    "performance": "low",
+    "funcoes": {
+      "red": false,
+      "yellow": "auxiliar",
+      "green": true,
+      "plaquinha": false,
+      "recepcao": false
+    }
+  },
+  {
+    "id": 1003,
+    "name": "Líder Exemplo",
+    "status": "active",
+    "type": "leader",
+    "category": "adult",
+    "gender": "female",
+    "performance": "high",
+    "funcoes": {
+      "red": true,
+      "yellow": "responsavel",
+      "green": true,
+      "plaquinha": true,
+      "recepcao": true
+    }
+  }
+]
