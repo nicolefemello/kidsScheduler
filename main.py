@@ -8,14 +8,14 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 
-from kidsScheduler.modules.exporter import exportar_csv, exportar_json, imprimir_escala
-from kidsScheduler.modules.loader import (
+from modules.exporter import exportar_csv, exportar_json, imprimir_escala
+from modules.loader import (
     carregar_historico,
     carregar_voluntarios,
     ids_bloqueados_no_primeiro_domingo,
 )
-from kidsScheduler.modules.scheduler import EscalaImpossivelError, domingos_do_mes, gerar_escala_mes
-from kidsScheduler.modules.validator import validar_escala
+from modules.scheduler import EscalaImpossivelError, domingos_do_mes, gerar_escala_mes
+from modules.validator import validar_escala
 
 PASTA_BASE = Path(__file__).resolve().parent
 ARQUIVO_VOLUNTARIOS = PASTA_BASE / "voluntarios.json"
